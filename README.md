@@ -1,10 +1,17 @@
-# Rake MCP
+# Rake
 
-Rake MCP is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server for firmware work. It gives your AI assistant what a firmware engineer reaches for: the exact registers, pins, interrupts and timing values of a microcontroller, decoders for crashes, checks of code and configuration, and working practice for hardware.
+Write and debug firmware with exact chip data.
 
-Everything it offers is reached through your assistant. Connect it, then ask in your own words. It needs no installation, and every tool only reads.
+On hardware, almost right does not work. Rake gives your AI assistant a firmware engineer's superpowers.
 
-This repository holds no part of the server. It holds the small files that point an assistant at it.
+- Know the chip: exact details for 935 microcontrollers from ST, Nordic, Espressif, Raspberry Pi, Microchip, NXP and TI.
+- Read a crash: turns a fault, a panic or a raw dump from the board into what went wrong and what to check next.
+- Get it right before you flash: timing worked out from your clock, and code and configuration checked against your part, with Zephyr, FreeRTOS and ESP-IDF covered.
+- Work like an engineer: what to measure first when a board hangs, resets or goes silent, and the order that keeps a bring-up on track.
+
+Read-only, and every lookup names its source. Free with a Rake account.
+
+Rake reaches your assistant as a hosted [Model Context Protocol](https://modelcontextprotocol.io) server. This repository holds no part of it. It holds the small files that point an assistant at it.
 
 ## Server address
 
@@ -16,7 +23,7 @@ https://mcp.rakelabs.ai/mcp
 
 ### Claude
 
-In Claude on the web or in the desktop app, open **Plugins** and search for Rake MCP. To add it by hand instead, choose **Add**, then **Add custom connector**, enter a name and the server address, and under **Authentication** choose **Sign in when needed**.
+In Claude on the web or in the desktop app, open **Plugins** and search for Rake. To add it by hand instead, choose **Add**, then **Add custom connector**, enter a name and the server address, and under **Authentication** choose **Sign in when needed**.
 
 ### Claude Code
 
@@ -60,7 +67,7 @@ Your assistant asks you to sign in when it connects or the first time it calls a
 
 Signing in tells the server one thing: that the caller has a Rake account. The assistant gets no access to the account, your email or your plan. A sign-in lasts ninety days.
 
-The same account opens [Rake](https://www.rakelabs.ai), which builds, flashes and debugs firmware on your board.
+This is Rake inside your assistant. On your own machine, [Rake](https://www.rakelabs.ai) builds, flashes and debugs firmware on your board.
 
 ## Not a certified tool
 
