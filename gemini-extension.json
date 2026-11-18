@@ -1,0 +1,11 @@
+{
+  "name": "rake-mcp",
+  "version": "1.0.0",
+  "description": "For firmware work: exact registers, pins, interrupts and bit timing of a microcontroller, crash decoders, and checks of code and configuration.",
+  "mcpServers": {
+    "rake-mcp": {
+      "url": "https://mcp.rakelabs.ai/mcp",
+      "type": "http"
+    }
+  }
+}

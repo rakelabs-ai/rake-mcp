@@ -1,0 +1,28 @@
+{
+  "name": "rake-mcp",
+  "version": "1.0.0",
+  "description": "For firmware work: exact registers, pins, interrupts and bit timing of a microcontroller, crash decoders, and checks of code and configuration.",
+  "author": {
+    "name": "Rake Labs",
+    "email": "support@rakelabs.ai"
+  },
+  "homepage": "https://www.rakelabs.ai/docs/firmware-mcp",
+  "repository": "https://github.com/rakelabs-ai/rake-mcp",
+  "license": "MIT",
+  "keywords": [
+    "firmware",
+    "embedded",
+    "microcontroller",
+    "stm32",
+    "esp32",
+    "nrf52",
+    "zephyr",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": {
+    "rake-mcp": {
+      "url": "https://mcp.rakelabs.ai/mcp"
+    }
+  }
+}
