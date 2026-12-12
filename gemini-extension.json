@@ -1,7 +1,7 @@
 {
   "name": "rake-mcp",
-  "version": "1.0.0",
-  "description": "Write and debug firmware with exact chip data.",
+  "version": "1.1.0",
+  "description": "Rake for agents. Run and debug firmware on simulated boards.",
   "mcpServers": {
     "rake-mcp": {
       "url": "https://mcp.rakelabs.ai/mcp",
