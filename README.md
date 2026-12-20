@@ -1,6 +1,8 @@
 # Rake for agents
 
-Run and debug firmware on simulated boards with [Rake Twin](https://www.rakelabs.ai/docs/firmware-mcp). No hardware required.
+Run firmware on a board you haven’t built yet.
+
+Rake turns your PCB design into a simulated board so your coding agent can run your firmware, find bugs and test fixes.
 
 ## Connect
 
@@ -33,4 +35,4 @@ gemini extensions install https://github.com/rakelabs-ai/rake-mcp
 
 > Run the HardFault sample on an STM32F407 Discovery. Break at `HardFault_Handler`. Which address caused the fault?
 
-[More examples](examples/README.md) · [Debugging skill](skills/rake-debug/SKILL.md) · [Data handling](https://www.rakelabs.ai/docs/data-handling#rake-mcp)
+[Documentation](https://www.rakelabs.ai/docs/firmware-mcp) · [More examples](examples/README.md) · [Debugging skill](skills/rake-debug/SKILL.md) · [Data handling](https://www.rakelabs.ai/docs/data-handling#rake-mcp)
