@@ -20,6 +20,14 @@ claude mcp add --transport http rake-mcp https://mcp.rakelabs.ai/mcp
 codex mcp add rake-mcp --url https://mcp.rakelabs.ai/mcp
 ```
 
+**Antigravity**
+
+```sh
+agy plugin install https://github.com/rakelabs-ai/rake-mcp
+```
+
+The plugin includes the Rake MCP server connection and the `rake-debug` skill. Sign in when prompted, then try the sample below.
+
 <details>
 <summary>Gemini CLI</summary>
 
@@ -29,7 +37,7 @@ gemini extensions install https://github.com/rakelabs-ai/rake-mcp
 
 </details>
 
-[Cursor](https://www.rakelabs.ai/docs/firmware-mcp#cursor) · [VS Code](https://www.rakelabs.ai/docs/firmware-mcp#vs-code) · [Antigravity](https://www.rakelabs.ai/docs/firmware-mcp#antigravity) · [Other agents](https://www.rakelabs.ai/docs/firmware-mcp#server-address)
+[Cursor](https://www.rakelabs.ai/docs/firmware-mcp#cursor) · [VS Code](https://www.rakelabs.ai/docs/firmware-mcp#vs-code) · [Antigravity without the plugin](https://www.rakelabs.ai/docs/firmware-mcp#antigravity) · [Other agents](https://www.rakelabs.ai/docs/firmware-mcp#server-address)
 
 ## Try it
 

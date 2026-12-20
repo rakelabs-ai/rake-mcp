@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "rake-mcp",
+  "displayName": "Rake",
+  "version": "1.1.0",
+  "description": "Run firmware on a board you haven’t built yet. Rake turns your PCB design into a simulated board so your coding agent can run your firmware, find bugs and test fixes.",
+  "author": {
+    "name": "Rake Labs",
+    "email": "support@rakelabs.ai",
+    "url": "https://www.rakelabs.ai"
+  },
+  "homepage": "https://www.rakelabs.ai/docs/firmware-mcp",
+  "repository": "https://github.com/rakelabs-ai/rake-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["firmware", "embedded", "microcontroller", "pcb", "kicad", "simulation", "debugging", "stm32", "esp32"],
+  "suggestedPrompts": [
+    "Run the hard-fault sample on the STM32F407 Discovery. Which memory access caused the crash?",
+    "Press the user button in the STM32F407 Discovery button sample. What happens to the LED?",
+    "Run the FreeRTOS sample on the nRF52840 DK for 200 ms. Which threads are blocked?"
+  ]
+}

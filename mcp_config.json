@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "rake-mcp": {
+      "serverUrl": "https://mcp.rakelabs.ai/mcp"
+    }
+  }
+}
